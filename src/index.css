@@ -64,6 +64,10 @@ All colors MUST be HSL.
     --sidebar-border: 220 13% 91%;
 
     --sidebar-ring: 217.2 91.2% 59.8%;
+    /* ✅ NEW: RIGHT SIDEBAR VARIABLES */
+    --right-sidebar-background: 0 0% 100%;   /* white in light mode */
+    --right-sidebar-foreground: 215 28% 17%; /* dark text */
+    --right-sidebar-border: 220 13% 91%;
   }
 
   .dark {
@@ -102,6 +106,7 @@ All colors MUST be HSL.
     --border: 217 33% 17%;
     --input: 217 33% 17%;
     --ring: 214 84% 65%;
+    /*left side bar */
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
@@ -110,6 +115,10 @@ All colors MUST be HSL.
     --sidebar-accent-foreground: 240 4.8% 95.9%;
     --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 217.2 91.2% 59.8%;
+    /* right side bar */
+    --right-sidebar-background: 0 0% 0%;     /* pure black in dark mode */
+    --right-sidebar-foreground: 210 40% 98%; /* white text */
+    --right-sidebar-border: 217 33% 17%;     /* dark gray border */
   }
 }
 
@@ -121,4 +130,10 @@ All colors MUST be HSL.
   body {
     @apply bg-background text-foreground;
   }
-}
+}.right-sidebar {
+    background-color: hsl(var(--right-sidebar-background));
+    color: hsl(var(--right-sidebar-foreground));
+    border-left: 1px solid hsl(var(--right-sidebar-border));
+  }
+
+

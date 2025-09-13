@@ -1,7 +1,7 @@
 import { Users, AlertTriangle, MapPin, CheckCircle, Bell } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-
+import index from "../index.css";
 const kpiData = [
   {
     title: "Total Active Tourists",
@@ -74,7 +74,7 @@ export default function Dashboard() {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-3xl font-bold text-foreground">Dashboard</h1>
+          <h1 className="text-3xl text-colour-red font-bold text-foreground">Dashboard</h1>
           <p className="text-muted-foreground">Tourist Safety Monitoring Overview</p>
         </div>
         <div className="flex items-center gap-2">
