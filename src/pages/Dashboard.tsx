@@ -1,6 +1,9 @@
 import { Users, AlertTriangle, MapPin, CheckCircle, Bell } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import { Menu } from "lucide-react";
+import { useState } from "react";
+
 import index from "../index.css";
 const kpiData = [
   {
@@ -69,13 +72,26 @@ const getSeverityColor = (severity: string) => {
   }
 };
 
+
 export default function Dashboard() {
+  const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 ">
       <div className="flex items-center justify-between">
-        <div>
-          <h1 className="text-3xl text-colour-red font-bold text-foreground">Dashboard</h1>
+         <div className="flex items-center gap-3">
+    {/* Hamburger */}
+    {/* <button 
+      className="p-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-800 md:hidden"
+      onClick={() => setIsSidebarOpen(!isSidebarOpen)}
+    >
+      <Menu className="w-6 h-6 text-foreground" />
+    </button> */}
+
+    <div>
+        
+          <h1 className="text-3xl  text-gray-900 font-bold text-foreground">Dashboard</h1>
           <p className="text-muted-foreground">Tourist Safety Monitoring Overview</p>
+        </div>
         </div>
         <div className="flex items-center gap-2">
           <Bell className="w-5 h-5 text-muted-foreground" />

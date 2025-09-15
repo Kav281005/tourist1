@@ -111,12 +111,12 @@ export default function TouristManagement() {
         </CardHeader>
         <CardContent>
           <div className="relative">
-            <Search className="absolute left-3 top-3 h-4 w-4 text-muted-foreground" />
+            <Search className="absolute  left-3 top-3 h-4 w-4 text-muted-foreground" />
             <Input
               placeholder="Search by name, digital ID, or country..."
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
-              className="pl-10"
+              className="pl-10 bg-gray-200"
             />
           </div>
         </CardContent>
@@ -167,12 +167,12 @@ export default function TouristManagement() {
                     {tourist.lastSeen}
                   </TableCell>
                   <TableCell>
-                    <div className="flex items-center gap-2">
-                      <Button size="sm" variant="outline">
-                        <Eye className="w-3 h-3 mr-1" />
+                    <div className="flex  items-center gap-2">
+                      <Button className="bg-indigo-400" size="sm" variant="outline">
+                        <Eye className="w-3 h-3 mr-1 " />
                         View
                       </Button>
-                      <Button size="sm" variant="outline">
+                      <Button className="bg-indigo-400" size="sm" variant="outline">
                         <Phone className="w-3 h-3 mr-1" />
                         Contact
                       </Button>

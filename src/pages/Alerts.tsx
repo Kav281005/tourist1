@@ -129,7 +129,7 @@ export default function Alerts() {
                 <SelectTrigger className="w-40">
                   <SelectValue />
                 </SelectTrigger>
-                <SelectContent>
+                <SelectContent >
                   <SelectItem value="All">All Severities</SelectItem>
                   <SelectItem value="High">High</SelectItem>
                   <SelectItem value="Medium">Medium</SelectItem>
@@ -144,7 +144,7 @@ export default function Alerts() {
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="All">All Statuses</SelectItem>
+                  <SelectItem  value="All">All Statuses</SelectItem>
                   <SelectItem value="Active">Active</SelectItem>
                   <SelectItem value="Acknowledged">Acknowledged</SelectItem>
                   <SelectItem value="Resolved">Resolved</SelectItem>
@@ -204,9 +204,9 @@ export default function Alerts() {
                   </div>
                 </div>
                 
-                <div className="flex flex-col gap-2 ml-4">
+                <div className="flex flex-col gap-2  ml-4">
                   {alert.status === "Active" && (
-                    <Button 
+                    <Button className="bg-green-500"
                       size="sm" 
                       variant="outline"
                       onClick={() => handleAcknowledge(alert.id)}

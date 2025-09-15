@@ -31,21 +31,22 @@ const navigationItems = [
 export function AppSidebar() {
   return (
     <Sidebar className="border-r border-border">
-      <SidebarHeader className="p-6 border-b border-border">
+      <SidebarHeader className="p-7 bg-gray-800 border-b border-border">
         <div className="flex items-center gap-3">
           <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
             <AlertTriangle className="w-5 h-5 text-primary-foreground" />
           </div>
           <div>
-            <h2 className="font-semibold text-sm">Tourist Safety</h2>
-            <p className="text-xs text-muted-foreground">Monitoring System</p>
+            <h2 className="font-bold text-xl bg-gradient-to-r from-blue-500 to-white  bg-clip-text text-transparent text-sm">GuardianGo</h2>
+            
+            <p className="text-xs text-gray-200 text-muted-foreground">Monitoring System</p>
           </div>
         </div>
       </SidebarHeader>
 
-      <SidebarContent>
+      <SidebarContent className=" pt-5 pr-7 pb-5 pl-5 bg-gray-800 text-white">
         <SidebarGroup>
-          <SidebarGroupLabel>Navigation</SidebarGroupLabel>
+          <SidebarGroupLabel className="font-bold text-xl text-white-600">Navigation</SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu>
               {navigationItems.map((item) => (
@@ -54,7 +55,7 @@ export function AppSidebar() {
                     <NavLink 
                       to={item.url}
                       className={({ isActive }) =>
-                        `flex items-center gap-3 px-3 py-2 rounded-lg transition-colors ${
+                        `flex items-center gap-3 px-3 py-5 rounded-lg transition-colors ${
                           isActive 
                             ? "bg-primary text-primary-foreground" 
                             : "hover:bg-accent text-foreground"

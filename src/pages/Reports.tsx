@@ -120,12 +120,12 @@ export default function Reports() {
                     <span>Size: {report.size}</span>
                   </div>
                 </div>
-                <Button 
+                <Button className="bg-blue-400"
                   variant="outline" 
                   size="sm"
                   onClick={() => handleDownload(report.title)}
                 >
-                  <Download className="w-4 h-4 mr-2" />
+                  <Download className="w-4  h-4 mr-2" />
                   Download
                 </Button>
               </div>

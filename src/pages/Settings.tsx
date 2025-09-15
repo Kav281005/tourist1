@@ -58,7 +58,7 @@ export default function Settings() {
                 </div>
                 <div className="flex items-center gap-3">
                   <Badge variant="outline">{role.users} users</Badge>
-                  <Button size="sm" variant="outline">Manage</Button>
+                  <Button className="bg-blue-400" size="sm" variant="outline">Manage</Button>
                 </div>
               </div>
             ))}
@@ -82,7 +82,7 @@ export default function Settings() {
                   <span className="font-medium text-foreground">{lang.name}</span>
                   <span className="text-sm text-muted-foreground ml-2">({lang.code})</span>
                 </div>
-                <Switch checked={lang.enabled} />
+                <Switch  checked={lang.enabled} />
               </div>
             ))}
           </div>
@@ -118,7 +118,7 @@ export default function Settings() {
                   >
                     {integration.status}
                   </Badge>
-                  <Button size="sm" variant="outline">Configure</Button>
+                  <Button className="bg-gray-300" size="sm" variant="outline">Configure</Button>
                 </div>
               </div>
             ))}
